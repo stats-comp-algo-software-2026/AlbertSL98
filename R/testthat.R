@@ -82,9 +82,12 @@ test_derivative <- function(){
   print( approx_grad(neg_log_likelihood, matrix(c(0.3,0.4)),design=sim_list$design, sim_list$outcome,1, 1e-5) )
 }
 
+print('------------------------------------------------------------------------')
 print('test are all close')
 test_q3()
+print('------------------------------------------------------------------------')
 print('test betas from two option')
 test_one_case()
+print('------------------------------------------------------------------------')
 print('test derivative from direct compute/finite element')
 test_derivative()
