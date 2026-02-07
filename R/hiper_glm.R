@@ -1,3 +1,10 @@
+#'Hiper GLM
+#'
+#' Fits a generalized linear model
+#'
+#' @param design design matrix
+#' @param outcome response vector
+#' @param option pseudo-inverse or optim, specify beta computation option
 #' @export
 hiper_glm <- function(design, outcome, option='pseudo-inverse'){
   #warning('hiper glm is not implemented yet')
