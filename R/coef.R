@@ -1,7 +1,7 @@
 #' @method coef hiperglm
 #' @export
 coef.hiperglm <- function(out){
-  warning('coef not implemented')
+  return(out$coef)
 }
 
 #' @method vcov hiperglm
@@ -13,5 +13,5 @@ vcov.hiperglm <- function(out){
 #' @method print hiperglm
 #' @export
 print.hiperglm <- function(out){
-  warning('print not implemented')
+  print(out$coef)
 }
